@@ -13,6 +13,7 @@ Statistical Data Science student at the **University of Connecticut** (B.S. May 
 |---|---|---|
 | [**MLB Team Success (2024)**](https://github.com/SeanTessman/mlb-team-success-2024) | Logistic regression and K-means on team batting stats. Classifies 83% of teams' winning records correctly and finds three offensive profiles | Python · pandas · scikit-learn |
 | [**MLB Pay, Productivity & Aging**](https://github.com/SeanTessman/mlb-aging-salary-regression) | Replicates a published economics paper from raw Lahman data, then extends it with regression diagnostics and newer seasons | R · tidyverse · regression |
+| [**Bike-Sharing Demand**](https://github.com/SeanTessman/bike-sharing-demand) | Cleans and explores two years of daily rental data, then predicts demand with ridge regression and a random forest on a time-ordered split (test R² ≈ 0.66) | Python · pandas · scikit-learn · Quarto |
 
 ## Tools
 
